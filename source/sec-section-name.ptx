@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-section-name" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Section Title</title>
+
+  <p> Text of section. </p>
+
+  <p>
+    Imagine tracing the path of a single fluid particle as it moves through a pipe that narrows
+    partway along its length. Because the fluid is incompressible, the same volume must pass
+    every cross-section in a given time, so the particle speeds up exactly where the pipe
+    narrows and slows down where it widens again.
+  </p>
+
+  <p>
+    Daniel Bernoulli noticed that this speeding up could not happen for free. A pressure
+    difference must exist between the wide and narrow sections to provide the force that
+    accelerates each parcel of fluid forward. Where the fluid moves fastest, the pressure
+    pushing on it from behind is, on average, lowest.
+  </p>
+
+  <p>
+    This trade-off between speed and pressure is the heart of the equation that carries his
+    name, and it explains phenomena as different as the lift on an airplane wing and the rustle
+    of a shower curtain pulled inward by a running shower.
+  </p>
+
+  <p>
+    Consider a thin tube of flow bounded by streamlines, so that no fluid crosses its walls.
+    Let a small parcel of fluid with cross-sectional area <em>A</em>, length <em>&#916;x</em>,
+    and density <em>&#961;</em> move from a region of pressure <em>p&#8321;</em>, height
+    <em>y&#8321;</em>, and speed <em>v&#8321;</em> to a region with pressure <em>p&#8322;</em>,
+    height <em>y&#8322;</em>, and speed <em>v&#8322;</em>.
+  </p>
+
+</section>
